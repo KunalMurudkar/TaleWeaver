@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Stories - TaleWeaver</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><h2>✨ TaleWeaver</h2></a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+                <a href="sample-stories.html" class="nav-link active">Sample Stories</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://your-story-generator-website.com" class="nav-cta" target="_blank">Create Story</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Sample Stories</h1>
+            <p>Experience the magic of personalized storytelling</p>
+        </div>
+    </section>
+
+    <!-- Story Gallery -->
+    <section class="story-gallery">
+        <div class="container">
+            <div class="gallery-intro">
+                <h2>See What's Possible</h2>
+                <p>These sample stories demonstrate how TaleWeaver transforms real challenges into empowering adventures. Click on any story to read it in full.</p>
+            </div>
+
+            <div class="story-grid">
+                <!-- Story 1: School Anxiety -->
+                <div class="story-card" data-story="school-anxiety">
+                    <div class="story-cover">
+                        <div class="cover-illustration school-scene">
+                            <div class="school-building"></div>
+                            <div class="child-character nervous"></div>
+                            <div class="friends-waving"></div>
+                        </div>
+                        <div class="story-badge">School Anxiety</div>
+                    </div>
+                    <div class="story-info">
+                        <h3>The Brave Explorer's First Day</h3>
+                        <p class="story-description">A story about overcoming school anxiety and making new friends</p>
+                        <div class="story-details">
+                            <span class="age-range">Ages 4-7</span>
+                            <span class="theme">Courage & Friendship</span>
+                        </div>
+                        <button class="read-story-btn" data-story="school-anxiety">Read Story</button>
+                    </div>
+                </div>
+
+                <!-- Story 2: Fear of the Dark -->
+                <div class="story-card" data-story="fear-dark">
+                    <div class="story-cover">
+                        <div class="cover-illustration night-scene">
+                            <div class="moon-stars"></div>
+                            <div class="child-character brave"></div>
+                            <div class="night-guardian"></div>
+                        </div>
+                        <div class="story-badge">Bedtime Fears</div>
+                    </div>
+                    <div class="story-info">
+                        <h3>The Guardian of the Night</h3>
+                        <p class="story-description">A tale about conquering bedtime fears and finding inner strength</p>
+                        <div class="story-details">
+                            <span class="age-range">Ages 3-6</span>
+                            <span class="theme">Bravery & Security</span>
+                        </div>
+                        <button class="read-story-btn" data-story="fear-dark">Read Story</button>
+                    </div>
+                </div>
+
+                <!-- Story 3: Making Friends -->
+                <div class="story-card" data-story="making-friends">
+                    <div class="story-cover">
+                        <div class="cover-illustration playground-scene">
+                            <div class="playground"></div>
+                            <div class="child-character shy"></div>
+                            <div class="friends-circle"></div>
+                        </div>
+                        <div class="story-badge">Social Skills</div>
+                    </div>
+                    <div class="story-info">
+                        <h3>The Friendship Bridge</h3>
+                        <p class="story-description">A story about building confidence and making new friends</p>
+                        <div class="story-details">
+                            <span class="age-range">Ages 5-8</span>
+                            <span class="theme">Confidence & Connection</span>
+                        </div>
+                        <button class="read-story-btn" data-story="making-friends">Read Story</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Reader Modal -->
+    <div id="story-modal" class="story-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Story Title</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="story-reader">
+                    <div class="story-pages" id="story-pages">
+                        <!-- Story content will be loaded here -->
+                    </div>
+                    <div class="story-controls">
+                        <button id="prev-page" class="control-btn">← Previous</button>
+                        <span id="page-indicator">Page 1 of 8</span>
+                        <button id="next-page" class="control-btn">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Content (Hidden) -->
+    <div id="story-content" style="display: none;">
+        <!-- School Anxiety Story -->
+        <div id="school-anxiety-story">
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="school-building-large"></div>
+                    <div class="child-nervous-large"></div>
+                </div>
+                <div class="page-text">
+                    <h3>The Brave Explorer's First Day</h3>
+                    <p>Once upon a time, there was a little explorer named [Child's Name] who was about to embark on the biggest adventure of their life...</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="morning-routine"></div>
+                </div>
+                <div class="page-text">
+                    <p>The morning of the big day, [Child's Name] felt butterflies in their tummy. "What if I don't make any friends?" they wondered. "What if I get lost?"</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="parent-comfort"></div>
+                </div>
+                <div class="page-text">
+                    <p>Mom and Dad gave [Child's Name] a special explorer's backpack filled with courage. "Remember," said Mom, "every great explorer feels nervous before their first adventure."</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="school-entrance"></div>
+                </div>
+                <div class="page-text">
+                    <p>As [Child's Name] walked through the school doors, they took a deep breath and remembered they were brave. The school was like a magical kingdom waiting to be explored!</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="meeting-teacher"></div>
+                </div>
+                <div class="page-text">
+                    <p>Their teacher, Ms. Sunshine, welcomed them with a warm smile. "Welcome, brave explorer! You're going to discover amazing things here."</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="making-friends"></div>
+                </div>
+                <div class="page-text">
+                    <p>At recess, [Child's Name] saw other explorers playing. Taking a deep breath, they walked over and said, "Hi! I'm [Child's Name]. Want to explore the playground together?"</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="friends-playing"></div>
+                </div>
+                <div class="page-text">
+                    <p>Soon, [Child's Name] had made three new friends! They discovered that being brave meant being yourself, and that's exactly what other kids liked about them.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="happy-ending"></div>
+                </div>
+                <div class="page-text">
+                    <p>At the end of the day, [Child's Name] couldn't wait to tell Mom and Dad about their amazing adventure. They had discovered that school was a wonderful place full of friends, learning, and fun!</p>
+                    <p class="story-moral"><strong>The End</strong><br>Remember: Every brave explorer feels nervous before their first adventure, but courage grows stronger with each new day!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fear of Dark Story -->
+        <div id="fear-dark-story">
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="bedroom-scene"></div>
+                    <div class="child-in-bed"></div>
+                </div>
+                <div class="page-text">
+                    <h3>The Guardian of the Night</h3>
+                    <p>In a cozy little house, there lived a brave child named [Child's Name] who was learning to be the Guardian of the Night...</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="night-shadows"></div>
+                </div>
+                <div class="page-text">
+                    <p>When bedtime came, [Child's Name] would look around their room and see mysterious shadows. "What if there are monsters under my bed?" they whispered.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="moon-wisdom"></div>
+                </div>
+                <div class="page-text">
+                    <p>One night, the Moon peeked through the window and said, "Dear [Child's Name], shadows are just friends playing hide-and-seek. You are the Guardian of the Night, and you have special powers!"</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="guardian-powers"></div>
+                </div>
+                <div class="page-text">
+                    <p>"Your guardian powers are: a brave heart, a calm breath, and the magic of knowing you are safe. Use them whenever you feel scared."</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="using-powers"></div>
+                </div>
+                <div class="page-text">
+                    <p>That night, when [Child's Name] felt scared, they remembered their powers. They took a deep breath, felt their brave heart beating, and whispered, "I am the Guardian of the Night, and I am safe."</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="peaceful-sleep"></div>
+                </div>
+                <div class="page-text">
+                    <p>As [Child's Name] used their guardian powers, the shadows became friendly shapes - a dancing tree, a sleeping cat, and a gentle breeze. They felt peaceful and safe.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="morning-success"></div>
+                </div>
+                <div class="page-text">
+                    <p>The next morning, [Child's Name] woke up feeling proud. They had used their guardian powers and discovered that the night was a peaceful time for rest and dreams.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="guardian-celebration"></div>
+                </div>
+                <div class="page-text">
+                    <p>From that night on, [Child's Name] knew they were truly the Guardian of the Night, protecting their dreams and sleeping peacefully until morning.</p>
+                    <p class="story-moral"><strong>The End</strong><br>Remember: You have guardian powers within you - a brave heart, calm breathing, and the knowledge that you are always safe!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Making Friends Story -->
+        <div id="making-friends-story">
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="playground-scene"></div>
+                    <div class="child-alone"></div>
+                </div>
+                <div class="page-text">
+                    <h3>The Friendship Bridge</h3>
+                    <p>In a magical playground, there lived a kind child named [Child's Name] who was learning to build bridges of friendship...</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="watching-others"></div>
+                </div>
+                <div class="page-text">
+                    <p>[Child's Name] loved to watch other children play together, but felt too shy to join in. "What if they don't want to play with me?" they thought.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="bridge-building"></div>
+                </div>
+                <div class="page-text">
+                    <p>One day, [Child's Name] noticed that friendships are like bridges - they need someone brave enough to start building them. "Maybe I can be that brave person," they thought.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="first-step"></div>
+                </div>
+                <div class="page-text">
+                    <p>Taking a deep breath, [Child's Name] walked over to a group playing with blocks. "Hi! I'm [Child's Name]. Can I help build something amazing?"</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="welcoming-friends"></div>
+                </div>
+                <div class="page-text">
+                    <p>"Of course!" said Maya, smiling. "We're building a castle. Want to help us make it even more magical?"</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="building-together"></div>
+                </div>
+                <div class="page-text">
+                    <p>As [Child's Name] helped build the castle, they discovered that making friends was like building together - everyone had different ideas that made the creation even better!</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="friendship-celebration"></div>
+                </div>
+                <div class="page-text">
+                    <p>By the end of recess, [Child's Name] had made three new friends! They realized that being kind, helpful, and brave enough to say "hello" was all it took to build bridges of friendship.</p>
+                </div>
+            </div>
+            <div class="story-page">
+                <div class="page-illustration">
+                    <div class="bridge-success"></div>
+                </div>
+                <div class="page-text">
+                    <p>From that day forward, [Child's Name] knew they had the power to build friendship bridges anywhere they went. They just needed to be brave enough to take the first step!</p>
+                    <p class="story-moral"><strong>The End</strong><br>Remember: Friendship bridges are built one brave "hello" at a time. You have everything you need to make wonderful friends!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Create Your Own Story?</h2>
+            <p>Every child deserves their own personalized adventure. Start creating magical stories today!</p>
+            <a href="https://your-story-generator-website.com" class="btn-primary large" target="_blank">Create Your Story</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>✨ TaleWeaver</h3>
+                    <p>Transforming challenges into adventures through personalized storytelling.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="index.html#how-it-works">How It Works</a></li>
+                        <li><a href="sample-stories.html">Sample Stories</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TaleWeaver. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <div class="chat-icon">☕️</div>
+            <div class="chat-label">Ask Grandma Elara</div>
+        </div>
+        
+        <div class="chat-modal" id="chat-modal">
+            <div class="chat-header">
+                <div class="chat-title">
+                    <span class="chat-avatar">🌸</span>
+                    <div class="chat-info">
+                        <h3>Chat with Grandma Elara</h3>
+                        <p>Gentle parenting wisdom & support</p>
+                    </div>
+                </div>
+                <button class="chat-close" id="chat-close">&times;</button>
+            </div>
+            
+            <div class="chat-disclaimer">
+                <p>💡 Remember, I'm here for gentle guidance and shared experience, not as a replacement for your doctor or therapist. Always seek professional help for serious concerns.</p>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-avatar">🌸</div>
+                    <div class="message-content">
+                        <p>Hello there, dear! I'm Grandma Elara. I've got a warm cup of tea and a lifetime of stories. What's on your mind about your little one today? Is it bedtime battles, big feelings, or something else?</p>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chat-input" placeholder="Ask about bedtime, tantrums, friendship..." maxlength="500">
+                    <button id="chat-send" class="chat-send-btn">
+                        <span class="send-icon">📤</span>
+                    </button>
+                </div>
+                <div class="chat-status" id="chat-status"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chat-widget.js"></script>
+</body>
+</html>
